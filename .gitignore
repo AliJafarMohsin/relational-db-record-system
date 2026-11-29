@@ -1,0 +1,10 @@
+# Ignore sensitive environment variables and local secrets
+.env
+
+# Ignore Python bytecode cache files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environment folders if used
+venv/
+.venv/

@@ -1,0 +1,5 @@
+full_name,email,dept_id,salary,status
+Amit Kumar,amit.kumar@example.com,1,58000,Active
+Sneha Gupta,sneha.gupta@example.com,2,75000,Active
+Vikram Singh,vikram.singh@example.com,1,61000,Inactive
+Neha Verma,neha.verma@example.com,2,69000,Active
